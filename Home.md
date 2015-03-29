@@ -1,6 +1,5 @@
-Welcome to the tinker-chrome wiki!
+# Welcome to the tinker-chrome wiki!
+
+## Getting started
 
 
-Getting started
-
-FAQ
